@@ -6,3 +6,5 @@ Set up
   * click on _style settings_
   * check _Customize field HTML_
   * check _Create a CSS class_ and put into it: `name, link`
+
+Link on profile is set in loadtable/js/profile.js on line 14
